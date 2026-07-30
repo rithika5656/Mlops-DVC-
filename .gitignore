@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+mlruns/
+metrics/
+models/
+.DS_Store
+.ipynb_checkpoints/
+.pytest_cache/
+
+# DVC outputs
+/data/iris.csv

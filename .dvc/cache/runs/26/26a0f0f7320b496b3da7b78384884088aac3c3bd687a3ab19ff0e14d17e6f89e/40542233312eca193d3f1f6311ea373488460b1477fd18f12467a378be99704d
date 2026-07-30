@@ -1,0 +1,19 @@
+cmd: python src/train.py --data-path data/iris.csv --model-path models/model.pkl
+deps:
+- path: data/iris.csv
+  hash: md5
+  md5: a3afd479d87ce6c1f49228d8ea2851c0
+  size: 4336
+- path: src/train.py
+  hash: md5
+  md5: e6753918245e887c212f898010dd0b5f
+  size: 2804
+outs:
+- path: metrics/accuracy.json
+  hash: md5
+  md5: fe064de2d8c3ec6cce1b355068ce6afc
+  size: 22
+- path: models/model.pkl
+  hash: md5
+  md5: 77436cbb1d746091f013a9b667e03494
+  size: 159425

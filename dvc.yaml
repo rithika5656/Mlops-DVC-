@@ -1,0 +1,17 @@
+stages:
+  create_dataset:
+    cmd: python create_dataset.py
+    deps:
+      - create_dataset.py
+    outs:
+      - data/iris.csv
+
+  train:
+    cmd: python src/train.py --data-path data/iris.csv --model-path models/model.pkl
+    deps:
+      - src/train.py
+      - data/iris.csv
+    outs:
+      - models/model.pkl
+    metrics:
+      - metrics/accuracy.json

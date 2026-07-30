@@ -1,0 +1,11 @@
+cmd: python create_dataset.py
+deps:
+- path: create_dataset.py
+  hash: md5
+  md5: c4c37149adfe0e64cdae810968b23d44
+  size: 613
+outs:
+- path: data/iris.csv
+  hash: md5
+  md5: a3afd479d87ce6c1f49228d8ea2851c0
+  size: 4336
